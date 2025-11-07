@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\Sem12_2\Caso01\Caso01\bin\Debug\Caso01.exe.config
+C:\Users\UPN\Desktop\Sem12_2\Caso01\Caso01\bin\Debug\Caso01.exe
+C:\Users\UPN\Desktop\Sem12_2\Caso01\Caso01\bin\Debug\Caso01.pdb
+C:\Users\UPN\Desktop\Sem12_2\Caso01\Caso01\obj\Debug\Caso01.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\Sem12_2\Caso01\Caso01\obj\Debug\Caso01.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Sem12_2\Caso01\Caso01\obj\Debug\Caso01.exe
+C:\Users\UPN\Desktop\Sem12_2\Caso01\Caso01\obj\Debug\Caso01.pdb
+C:\Users\UPN\Desktop\Sem12_2\Caso01\Caso01\obj\Debug\Caso01.exe.config
